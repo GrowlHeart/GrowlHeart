@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">GrowlHeart — Python, C# и веб-разработка</title>
+  <desc id="desc">Тёмный баннер с фиолетовым свечением, сеткой и геометрическим сердцем.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101528"/><stop offset="1" stop-color="#171126"/></linearGradient>
+    <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#a994ff"/><stop offset="1" stop-color="#64e8cb"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#8d63ec" stop-opacity=".26"/><stop offset="1" stop-color="#8d63ec" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b3a5db" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="338" rx="24" fill="url(#bg)" stroke="#39304f"/>
+  <rect x="2" y="2" width="1196" height="336" rx="23" fill="url(#grid)"/>
+  <ellipse cx="975" cy="170" rx="290" ry="225" fill="url(#glow)"/>
+  <rect x="50" y="46" width="4" height="20" rx="2" fill="#75e5ce"/>
+  <text x="68" y="61" font-family="Consolas,monospace" font-size="13" letter-spacing="3" fill="#b7adc9">GROWLHEART / DEVELOPMENT</text>
+  <text x="48" y="155" font-family="Segoe UI,Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-3" fill="#f4f0ff">GrowlHeart<tspan fill="#a994ff">.</tspan></text>
+  <text x="52" y="201" font-family="Segoe UI,Arial,sans-serif" font-size="23" fill="#c4bbd6">От идеи — к работающему проекту.</text>
+  <text x="52" y="274" font-family="Consolas,monospace" font-size="16" fill="#8c83a1">01 <tspan fill="#d3cae5">Python</tspan><tspan dx="28" fill="#8c83a1">02 </tspan><tspan fill="#d3cae5">C# / .NET</tspan><tspan dx="28" fill="#8c83a1">03 </tspan><tspan fill="#d3cae5">Web</tspan></text>
+  <g transform="translate(966 160)">
+    <circle r="108" fill="none" stroke="#9381bc" stroke-opacity=".23"/>
+    <circle r="82" fill="none" stroke="#9381bc" stroke-opacity=".15" stroke-dasharray="3 9"/>
+    <path d="M0 56L-60-4L-60-29L-36-49L-12-49L0-33L12-49L36-49L60-29L60-4Z" fill="#a994ff" fill-opacity=".08" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-60-4H-25L-12-23L3 15L17-4H60" fill="none" stroke="#79e7d0" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="108" r="5" fill="#a994ff"/><circle cx="-76" cy="76" r="4" fill="#79e7d0"/>
+  </g>
+  <path d="M52 316H1148" stroke="#a994ff" stroke-opacity=".18"/>
+</svg>
